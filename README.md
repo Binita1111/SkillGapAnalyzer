@@ -1,2 +1,3 @@
-#skill gap analyzer
-#final year project
+# SkillGapAnalyzer
+
+Final year project for skill gap analysis and resume evaluation.
